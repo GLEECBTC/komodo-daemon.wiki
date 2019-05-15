@@ -668,13 +668,18 @@ ulimit -n
 ## Create `start` Script
 We need a `start` script in the home dir to start Komodo, assetchains and all 3rd party coin daemons with `-pubkey` option. `-pubkey` is not required for BTC daemon. All other coins needs it. Here is an example of start script (change the pubkey with your Notary Node pubkey):
 ```shell
+#!/bin/bash
+source ~/komodo/src/pubkey.txt
 bitcoind &
-chipsd -pubkey="02a854251adfee222bede8396fed0756985d4ea905f72611740867c7a4ad6488c1" &
-gamecreditsd -pubkey="02a854251adfee222bede8396fed0756985d4ea905f72611740867c7a4ad6488c1" &
-einsteiniumd -pubkey="02a854251adfee222bede8396fed0756985d4ea905f72611740867c7a4ad6488c1" &
-gincoind -pubkey="02a854251adfee222bede8396fed0756985d4ea905f72611740867c7a4ad6488c1" &
+chipsd -pubkey=$pubkey &
+gamecreditsd -pubkey=$pubkey &
+einsteiniumd -pubkey=$pubkey &
+gincoind -pubkey=$pubkey &
+~/VerusCoin/src/verusd -pubkey=$pubkey &
+~/hush3/src/hushd -pubkey=$pubkey &
+sleep 60
 cd komodo/src
-./komodod -gen -genproclimit=1 -notary -pubkey="02a854251adfee222bede8396fed0756985d4ea905f72611740867c7a4ad6488c1" &
+./komodod -gen -genproclimit=1 -notary -pubkey=$pubkey &
 sleep 600
 ./assetchains
 ```
