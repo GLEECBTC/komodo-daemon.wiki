@@ -596,14 +596,14 @@ git checkout dev
 cp ~/komodo/src/pubkey.txt ~/SuperNET/iguana/pubkey.txt
 ```
 #### Create `wp_7776`
-Create `wp_7776` file inside `iguana` dir with your 24 words seed passphrase. The file should look like below (replace `YOUR VERY SECURE PASSPHRASE` with your own):
+Create `wp_7776` file inside `iguana` dir with your 24 words passphrase. The file should look like below (replace `YOUR VERY SECURE PASSPHRASE` with your own):
 
 ```curl
 curl --url "http://127.0.0.1:7776" --data "{\"method\":\"walletpassphrase\",\"params\":[\"YOUR VERY SECURE PASSPHRASE\", 9999999]}"
 ```
 #### Make `wp_7776` file executable
 ```shell
-chmod +x wp_7776
+chmod 700 wp_7776
 ```
 #### Create `userhome.txt`
 Create `userhome.txt` file inside `iguana` dir with your server user name. Here is an example using user `dextar` and how the file should look like.
