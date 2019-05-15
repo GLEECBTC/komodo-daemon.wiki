@@ -28,7 +28,6 @@ Ubuntu LTS x64 - minimal installation with Openssh server.
 - [Perform Initial Setup for creating new user, give sudo permission, change SSH port, disable `root` login, disable password authentication for login](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04)
 - Please run processes as an unprivileged user and use sudo where necessary
 
-
 ## Install Dependencies
 Install regular deps
 ```shell
@@ -579,6 +578,10 @@ For all other Komodo assetchains, use the following command to `stop` the daemon
 ```shell
 cd ~/komodo/src
 ./fiat-cli stop
+```
+### After all chains daemons were stopped gracefully, let's secure all Komodo Assetchin conf file inside `.komodo` dir.
+```shell
+find ~/.komodo -type f -iname "*.conf" -exec chmod 600 {} \;
 ```
 
 ---
