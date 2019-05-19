@@ -78,6 +78,7 @@ txindex=1
 server=1
 daemon=1
 rpcworkqueue=256
+rpcbind=127.0.0.1
 ```
 Secure the `komodo.conf` file
 ```
