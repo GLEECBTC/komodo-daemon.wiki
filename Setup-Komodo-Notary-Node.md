@@ -28,7 +28,7 @@ Ubuntu LTS x64 - minimal installation with Openssh server.
 - [Perform Initial Setup for creating new user, give sudo permission, change SSH port, disable `root` login, disable password authentication for login](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04)
 - Please run processes as an unprivileged user and use sudo where necessary
 
-**Here is a repo with automated script to prepare your fresh Ubuntu server with initial setup https://github.com/webworker01/freshubuntu **
+*Here is a repo with automated script to prepare your fresh Ubuntu server with initial setup https://github.com/webworker01/freshubuntu *
 
 ## Install Dependencies
 Install regular deps
