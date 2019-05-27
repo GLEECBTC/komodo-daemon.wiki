@@ -474,6 +474,7 @@ chipsd &
 gamecreditsd &
 einsteiniumd &
 gincoind &
+~/hush3/src/hushd &
 ```
 
 #### Start Komodo and all assetchains including VRSC & HUSH3
