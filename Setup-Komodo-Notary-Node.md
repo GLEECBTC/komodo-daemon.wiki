@@ -79,6 +79,7 @@ server=1
 daemon=1
 rpcworkqueue=256
 rpcbind=127.0.0.1
+rpcallowip=127.0.0.1
 ```
 Secure the `komodo.conf` file
 ```
@@ -145,6 +146,7 @@ rpcuser=bitcoinrpc
 rpcpassword=password
 bind=127.0.0.1
 rpcbind=127.0.0.1
+rpcallowip=127.0.0.1
 ```
 secure the `bitcoin.conf` file
 ```shell
@@ -297,6 +299,8 @@ rpcuser=user
 rpcpassword=password
 bind=127.0.0.1
 rpcbind=127.0.0.1
+rpcbind=127.0.0.1
+rpcallowip=127.0.0.1
 ```
 secure the `gamecredits.conf` file
 ```shell
@@ -364,6 +368,8 @@ rpcuser=user
 rpcpassword=password
 bind=127.0.0.1
 rpcbind=127.0.0.1
+rpcbind=127.0.0.1
+rpcallowip=127.0.0.1
 ```
 secure the `einsteinium.conf` file
 ```shell
@@ -430,6 +436,8 @@ rpcuser=user
 rpcpassword=password
 bind=127.0.0.1
 rpcbind=127.0.0.1
+rpcbind=127.0.0.1
+rpcallowip=127.0.0.1
 ```
 secure the `gincoin.conf` file
 ```shell
