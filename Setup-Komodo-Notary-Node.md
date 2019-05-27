@@ -8,7 +8,7 @@ If you have any problems, please join #notarynode on the [Komodo Discord](https:
 
 ## Hardware
 
-Komodo currently only works on Linux. To setup Komodo Notary Node be sure you have a good solid server with the following requirements:
+Komodo Notary Node setup currently only works on Linux. To setup Komodo Notary Node be sure you have a good solid server with the following minimum requirements:
 
  - CPU: A good CPU (Xeon/i7)
  - RAM: 64GB
