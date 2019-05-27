@@ -213,6 +213,8 @@ rpcuser=user
 rpcpassword=password
 addnode=5.9.253.195
 addnode=74.208.210.191
+rpcbind=127.0.0.1
+rpcallowip=127.0.0.1
 ```
 secure the `chips.conf` file
 ```shell
@@ -299,7 +301,6 @@ rpcuser=user
 rpcpassword=password
 bind=127.0.0.1
 rpcbind=127.0.0.1
-rpcbind=127.0.0.1
 rpcallowip=127.0.0.1
 ```
 secure the `gamecredits.conf` file
@@ -368,7 +369,6 @@ rpcuser=user
 rpcpassword=password
 bind=127.0.0.1
 rpcbind=127.0.0.1
-rpcbind=127.0.0.1
 rpcallowip=127.0.0.1
 ```
 secure the `einsteinium.conf` file
@@ -435,7 +435,6 @@ txindex=1
 rpcuser=user
 rpcpassword=password
 bind=127.0.0.1
-rpcbind=127.0.0.1
 rpcbind=127.0.0.1
 rpcallowip=127.0.0.1
 ```
