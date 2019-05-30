@@ -477,14 +477,14 @@ gincoind &
 ~/hush3/src/hushd &
 ```
 
-#### Start Komodo and all assetchains including VRSC & HUSH3
+#### Start Komodo and all assetchains
 ```
 cd ~/komodo/src
 ./komodod &
 ./assetchains.old
 ```
 
-Now wait for all chain to finish sync. You can check check sync progress with `tail -f` command. All coin data dir creates a `debug.log` file, we just need a `tail` that file. Komodo assetchains has their own data dir inside `~/.komodo` directory.
+Now wait for all chain to finish sync. This might take about 8-10 hours depending on your machine and internet connection. You can check check sync progress with `tail -f` command. All coin data dir creates a `debug.log` file, we just need a `tail` that file. Komodo assetchains has their own data dir inside `~/.komodo` directory.
 
 #### Commands to tail `debug.log`
 ```shell
