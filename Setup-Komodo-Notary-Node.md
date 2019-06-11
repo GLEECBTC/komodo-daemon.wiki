@@ -17,7 +17,7 @@ Komodo Notary Node setup currently only works on Linux. To setup Komodo Notary N
 
 ## Operating System
 
-Ubuntu LTS x64 - minimal installation with Openssh server.
+Debian/Ubuntu LTS x64 - minimal installation with Openssh server.
 
 ## Security
 
