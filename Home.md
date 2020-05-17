@@ -1,3 +1,5 @@
+# ! This wiki is outdated and not updating. Please use documentation websites https://docs.komodoplatform.com/ https://developers.komodoplatform.com/
+
 Welcome to the komodo wiki! This is where you find more information about Komodo (KMD)
 
 ### Komodo
