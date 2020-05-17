@@ -1,0 +1,1 @@
+https://docs.komodoplatform.com/notary/setup-Komodo-Notary-Node.html
