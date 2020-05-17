@@ -12,7 +12,6 @@
 [Setup Insight Explorer](https://github.com/DeckerSU/komodo-explorers-install)  
 
 **Notary Node**  
-[Setup Komodo Notary Node](https://github.com/KomodoPlatform/komodo/wiki/Setup-Komodo-Notary-Node)  
 [Notary Node security](https://github.com/KomodoPlatform/komodo/wiki/Standard-Security-Setup-for-Nodes)  
 [Updating Notary Node](https://github.com/KomodoPlatform/komodo/wiki/Updating-notary-node-in-few-lessons)  
 [NN Assetchains Guide](https://github.com/KomodoPlatform/komodo/wiki/Assetchains-Guide-for-Notary-Nodes)  
