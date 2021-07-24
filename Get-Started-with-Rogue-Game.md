@@ -120,9 +120,8 @@ pip3 install setuptools wheel slick-bitcoinrpc
 ```
 Clone the repo and copy the required files
 ```shell
-git clone https://github.com/tonymorony/komodo_cryptoconditions_tui 
-cd komodo_cryptoconditions_tui
-git checkout rogue
+git clone https://github.com/tonymorony/komodo-cctools-python
+cd komodo-cctools-python
 cp -r * ~/komodo/src
 cp ~/.komodo/ROGUE/ROGUE.conf ~/komodo/src/ROGUE.conf
 ```
