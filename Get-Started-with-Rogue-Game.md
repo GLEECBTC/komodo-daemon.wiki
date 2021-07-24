@@ -35,16 +35,16 @@ Once you have installed all dependencies correctly, it is time to clone and comp
 For macOS (OSX) use `./zcutil/build-mac.sh -j8` to compile(change `8` from `-j8` to any number of CPU threads you want to use for compiling).
 ```shell
 cd ~
-git clone https://github.com/jl777/komodo
+git clone https://github.com/tonymorony/komodo
 cd komodo
-git checkout jl777
+git checkout rogue_play
 ./zcutil/fetch-params.sh
 ./zcutil/build.sh -j$(nproc)
 ```
 ## Update `komodod`
 ```shell
 cd ~/komodo
-git checkout jl777
+git checkout rogue_play
 git pull
 ./zcutil/build.sh -j$(nproc)
 ```
@@ -56,10 +56,10 @@ We need to get `pubkey` value for the smartaddress you are going to use the ROGU
 Start the ROGUE chain with the following command in a terminal window and wait for the daemon to fully sync. **Don't close this terminal window and keep it running.**
 ```shell
 cd ~/komodo/src
-./komodod -ac_name=ROGUE -ac_supply=1000000 -addnode=5.9.102.210  -ac_cclib=rogue -ac_perc=10000000 -ac_reward=100000000 -ac_cc=60001 -ac_script=2ea22c80203d1579313abe7d8ea85f48c65ea66fc512c878c0d0e6f6d54036669de940febf8103120c008203000401cc -daemon
+./komodod -ac_name=ROGUE -ac_supply=1000000 -addnode=95.217.44.58  -ac_cclib=rogue -ac_perc=10000000 -ac_reward=100000000 -ac_cc=60001 -ac_script=2ea22c80203d1579313abe7d8ea85f48c65ea66fc512c878c0d0e6f6d54036669de940febf8103120c008203000401cc -daemon
 ```
 ### Step 2
-Open a new terminal window and  issue the following command to generate a new address and you can use the rest of the commands in this terminal including gameplay.
+Open a new terminal window and issue the following command to generate a new address and you can use the rest of the commands in this terminal including gameplay.
 ```shell
 ./komodo-cli -ac_name=ROGUE getnewaddress
 ```
@@ -99,7 +99,7 @@ Output:
 Your pubkey is now set and you can proceed to next step. You can keep this pubkey saved up and use it again. Best way would be to pass the pubkey value directly in the daemon start command. Based on the above steps, if you want to start the daemon with pubkey next time, use the following command
 ```shell
 cd ~/komodo/src
-./komodod -ac_name=ROGUE -pubkey=02f183a71e93dfa7672ce7212187e45eabcf4077fed575348504b20295751ab1a2 -ac_supply=1000000 -addnode=5.9.102.210  -ac_cclib=rogue -ac_perc=10000000 -ac_reward=100000000 -ac_cc=60001 -ac_script=2ea22c80203d1579313abe7d8ea85f48c65ea66fc512c878c0d0e6f6d54036669de940febf8103120c008203000401cc -daemon
+./komodod -ac_name=ROGUE -pubkey=02f183a71e93dfa7672ce7212187e45eabcf4077fed575348504b20295751ab1a2 -ac_supply=1000000 -addnode=95.217.44.58  -ac_cclib=rogue -ac_perc=10000000 -ac_reward=100000000 -ac_cc=60001 -ac_script=2ea22c80203d1579313abe7d8ea85f48c65ea66fc512c878c0d0e6f6d54036669de940febf8103120c008203000401cc -daemon
 ```
 **Always keep the terminal open where you are running the daemon and start a new terminal window to start playing.**
 ***
@@ -278,7 +278,7 @@ Once you have enough Gold and if you want to convert them into ROGUE coin, quit 
 
 #### Useful read:
 Here is the doc on how to play `rogue` game: https://github.com/jl777/komodo/blob/jl777/src/cc/rogue/rogue.doc
-Here are some description on how it works: https://github.com/jl777/komodo/blob/jl777/src/cc/rogue_rpc.cpp
+Here are some descriptions of how it works: https://github.com/jl777/komodo/blob/jl777/src/cc/rogue_rpc.cpp
 
 ## Important!
 This game is being developed. There are bugs present. If you find any bugs, please report them to `cc-rogue` channel in [Komodo Discord](https://komodoplatform.com/discord)
